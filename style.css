@@ -1,0 +1,170 @@
+*{
+    margin: o;
+    padding: 0;
+    box-sizing: border-box;
+}
+html {
+    font-size: 10px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 56px;
+    padding: 0px 16px;
+}
+
+.left-section{
+
+display: flex;
+align-items: center;
+cursor: pointer;
+
+
+}
+.left-section img{
+
+    width: 46%;
+    padding-left: 16px;
+}
+.mid-section {
+
+    display: flex;
+    align-items: center;
+   padding-left: -9px;
+
+   
+}
+.mid-section form{
+    display: flex;
+    height: 40px;
+    width: 628px;
+}
+.mid-section input{
+
+    width: 100%;
+    border-radius: 6px 0px 0px 6px;
+    padding: 16px;
+    font-size: 16px;
+    border: 1px solid #d3d3d3;
+
+
+}
+.mid-section button{
+
+width: 64px;
+border-radius: o 4px 4px 0 ;
+border: 1px solid #d3d3d3;
+background-color: #f8f8f8;
+cursor: pointer;
+}
+.mid-section button:hover{
+
+    background-color: rgb(200, 198, 198);
+    border-color: #d8c0ff;
+}
+
+.mid-section .fa-microphone{
+
+width: 40px;
+height: 40px;
+background-color: #f2f1f1;
+border-radius: 50%;
+display: flex;
+justify-content: center;
+align-items: center;
+font-size: 16px;
+margin-left: 12px;
+cursor: pointer;
+
+}
+.right-section a {
+ margin-right: 18px;
+ font-size: 16px;
+ color: black;
+ text-decoration: none;
+
+
+
+}
+.content-erea {
+    height: calc(100vh - 56px);
+display: flex;
+    background-color: #e2e1e4;
+}
+aside {
+
+    width: 280px;
+    height: 100%;
+    background-color: rgb(255, 255, 255);
+overflow-y: auto;
+
+}
+nav {
+
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    margin: 15px 0px;
+    padding-right: 10px;
+
+
+}
+
+.nav-link {
+
+    display: flex;
+    align-items: center;
+    
+    padding: 10px 16px;
+    text-decoration: none;
+
+}
+.nav-link i{
+    font-size: 18px;
+    color: #0f0e0e;
+}
+.nav-link:hover{
+    background-color: #d8c0ff;
+
+}
+
+.nav-link span{
+    margin-left: 24px;
+    font-size: 18px;
+    color: black;
+    font-weight: 400;
+    line-height: 20px;
+    
+}
+.active {
+    background-color: #e6e6e7;
+}
+.active-span{
+    font-weight: 500;
+}
+
+hr {
+background-color: #d3d3d3;
+height: 2px;
+border: none;
+margin: 15px 0px;
+
+}
+nav p {
+    font-size: 15px;
+    color: #3e3d3f;
+    font-weight: 500;
+    padding: 8px 16px;
+    text-transform: uppercase;
+    
+
+}
+
+.chanell-img {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+}
+
